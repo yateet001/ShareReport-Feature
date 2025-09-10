@@ -1,0 +1,3 @@
+com\example\powerbi\service\PowerBiService.class
+com\example\powerbi\controller\PowerBiController.class
+com\example\powerbi\PowerbiBackendApplication.class

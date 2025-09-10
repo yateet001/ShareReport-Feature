@@ -1,0 +1,30 @@
+.powerbi-report-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    width: 100vw;
+    overflow: hidden;
+    margin: 0;
+    padding: 0;
+    z-index: 9999;
+}
+
+.report-style-class {
+    height: 100% !important;
+    width: 100% !important;
+    border: none;
+}
+
+.download-buttons-container {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    z-index: 10000;
+}
+
+.download-buttons-container button {
+    padding: 10px 20px;
+    cursor: pointer;
+    margin-right: 10px;
+}
