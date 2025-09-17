@@ -12,12 +12,15 @@ import {
   MdStar,
 } from 'react-icons/md';
 import ExportModal from '../Export/ExportModal';
+import ShareReport from '../Share/ShareReport';
 import { useFullscreen } from '../../hooks/useFullscreen';
 import { topBarContainer, topBarItem } from './TopBar.style';
 
 const TopBar: React.FC = () => {
   const { toggleFullscreen } = useFullscreen();
+  const [isShareOpen, setIsShareOpen] = useState(false);
   const [isExportOpen, setIsExportOpen] = useState(false);
+
   return (
     <>
       <div className={topBarContainer}>
@@ -27,7 +30,7 @@ const TopBar: React.FC = () => {
         <span className={topBarItem} onClick={() => setIsExportOpen(true)}>
           <MdFileUpload /> Export
         </span>
-        <span className={topBarItem}>
+        <span className={topBarItem} onClick={() => setIsShareOpen(true)}>
           <MdShare /> Share
         </span>
         <span className={topBarItem}>
@@ -52,9 +55,11 @@ const TopBar: React.FC = () => {
           <MdStar /> Favorite
         </span>
       </div>
+      {/* ✅ Export Modal */}
       <ExportModal isOpen={isExportOpen} onClose={() => setIsExportOpen(false)} />
+      {/* ✅ Share Modal */}
+      <ShareReport isOpen={isShareOpen} onClose={() => setIsShareOpen(false)} />
     </>
-
   );
 };
 
